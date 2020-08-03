@@ -1,0 +1,1 @@
+siehe https://github.com/futurice/chilipie-kiosk/
