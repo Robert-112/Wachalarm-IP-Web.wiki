@@ -9,3 +9,8 @@ Hier finden Sie weitere Informationen zur Nutzung des Wachalarm IP-Web
 4. Rückmeldefunktion
 5. Schnittstelle
 6. Sonstiges
+
+# Weiteres
+
+1. Todo-Liste
+2. Wishes & Dreams
