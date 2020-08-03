@@ -12,5 +12,4 @@ Hier finden Sie weitere Informationen zur Nutzung des Wachalarm IP-Web
 
 # Weiteres
 
-1. [Todo-Liste](Todo)
-2. Wishes & Dreams
+* [Todo-Liste](Todo)
