@@ -1,5 +1,11 @@
 # Fehler und geplante Neuerungen
 
+fehlerhafte json bei socket-api
+Umstellung auf PM2 als Service-Manager
+Link zu DBRD-Uuid auf Twitter
+Hinweis bei abgelaufenen Dashboards nach Socket-Reconnect 
+
+
 ## 1. Priorität (Fehler)
 
 - für jeden neuen Einsatz sollte eine UUID erstellt werden, die bei nachfolgen Alarmierungen verglichen wird (zur Vermeidung von doppelten Alarmierungen, falls über die Schnittstelle der Alarm nochmals gleichlautend übermittelt wird)
