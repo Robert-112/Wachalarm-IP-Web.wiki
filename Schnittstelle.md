@@ -44,4 +44,4 @@ Erläuterung folgt.
       "zeit_c": ""\
     }\
   ]\
-}\
+}
