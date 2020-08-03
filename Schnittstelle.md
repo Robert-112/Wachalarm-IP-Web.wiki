@@ -32,7 +32,7 @@ Erläuterung folgt.
       "einsatzmittel": "FL CB 01/82-01",
       "zeit_a": "17:16",
       "zeit_b": "",
-      "zeit_c": ""`
+      "zeit_c": ""
     },
     {
       "typ": "ALARM",
