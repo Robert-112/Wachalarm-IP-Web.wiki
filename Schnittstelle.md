@@ -2,8 +2,8 @@ Erläuterung folgt.
 
 ## Beispiel JSON
 
-`{`
-  `"einsatzdaten": {`
+`{
+  "einsatzdaten": {`
     `"uuid": "bb7a4c31-bb95-442a-34f3-9edd344151c7",`
     `"nummer": "419123456",`
     `"alarmzeit": "19.02.16&17:16",`
