@@ -42,13 +42,19 @@
 - Pakete aktualisieren
 	- textfit aktualisieren
 
-## 4. Priorität (zu späterer Zeit)
+# Wishes & Dreams (zu späterer Zeit)
 
 - anpassen der Durchsage je Benutzer, durch eigene Ersetzung und Reihenfolge
 - Ausnahmen festlegen können, wann keine Musik abgespielt wird
-- Indivduelle Texte für Web-Anwendung hinterlegen können:
-	- "© Leitstelle Lausitz"
-	- Impressium
-	- Datenschutzerklärung
-	- Titel der Anwendung
-	- Versionsnummer
+
+
+# Erledigt
+
+~~
+- Individuelle Texte für Web-Anwendung hinterlegen können:
+* "© Leitstelle Lausitz"
+* Impressum
+* Datenschutzerklärung
+* Titel der Anwendung
+* Versionsnummer
+~~
