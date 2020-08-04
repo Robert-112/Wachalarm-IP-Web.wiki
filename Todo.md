@@ -4,6 +4,7 @@ fehlerhafte json bei socket-api
 Umstellung auf PM2 als Service-Manager
 Link zu DBRD-Uuid auf Twitter
 Hinweis bei abgelaufenen Dashboards nach Socket-Reconnect 
+Alle potenziellen Rückmeldungen in CSV mit aufnehmen
 
 
 ## 1. Priorität (Fehler)
