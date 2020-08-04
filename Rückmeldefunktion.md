@@ -10,7 +10,7 @@ Die Zuweisung der entsprechenden Liste zu einer bestimmten Wache und die Entgege
 
 # Anleitung zur Pflege von Twitter-Listen
 
-Diese Anleitung erklärt, wie Twitter-Benutzer zu einer Twitter-Liste hinzugefügt werden.
+Diese Anleitung erklärt, wie eigenständig Twitter-Benutzer zu einer Twitter-Liste hinzugefügt und verwaltet werden.
 
 ### 1. Einloggen 
 - auf [https://twitter.com/](https://twitter.com/) mit dem Account, der die Liste verwalten soll.
