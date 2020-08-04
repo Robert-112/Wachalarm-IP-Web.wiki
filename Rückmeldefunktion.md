@@ -12,18 +12,21 @@ Die Zuweisung der Liste zur Wache und die Entgegennahme der Rückmeldungen erfol
 
 ## Anleitung zur Pflege von Twitter-Listen
 
-**1.** Einloggen auf [https://twitter.com/](https://twitter.com/) mit dem Account, der die Liste verwalten soll.
+### 1. Einloggen 
+- auf [https://twitter.com/](https://twitter.com/) mit dem Account, der die Liste verwalten soll.
 
-**2.** Entwickler-Zugang beantragen, falls noch keine API-Zugangsdaten vorhanden sind 
+### 2. Entwickler-Zugang beantragen
+- nur notwendig falls noch keine API-Zugangsdaten vorhanden sind 
 - siehe Anleitung Twitter-Entwicklerzugang:
   - [https://developer.twitter.com/en/apply-for-access](https://developer.twitter.com/en/apply-for-access)
   - Achtung: die Freischaltung durch Twitter kann 1-3 Tage dauern
   - Ohne Entwickler-Zugang ist keine Verteilung der Rückmeldung an die Twitter-Liste möglich
 
-**3.** Unter "Listen" eine Neue Liste anlegen:\
+### 3. Liste anlegen
+- Unter "Listen" eine Neue Liste anlegen:\
 (falls noch nicht vorhanden, sonst die bestehende Liste auswählen)
 
-- Name: 
+- Name der Liste: 
 
   > "RMLD – `‹KFZ-Kennzeichen›` `‹Wachen-Typ›` `‹kurzer Wachenname›`"
   
@@ -31,7 +34,7 @@ Die Zuweisung der Liste zur Wache und die Entgegennahme der Rückmeldungen erfol
   - RMLD – CB FW GW Süd
   - RMLD – SPN HF Test
 
-- Beschreibung: 
+- Beschreibungstext der Liste: 
 
   > "Rückmeldesystem – `‹voller Wachenname›`"
   
@@ -39,25 +42,25 @@ Die Zuweisung der Liste zur Wache und die Entgegennahme der Rückmeldungen erfol
   - Rückmeldesystem – CB FW Gerätehaus Süd
   - Rückmeldesystem – SPN HF Testwache
 
-- **ACHTUNG**: unbedingt den Haken bei „Auf privat ändern" aktivieren, sonst kann die Liste und deren Mitglieder von jedem öffentlich eingesehen werden.\
-
+- **ACHTUNG**: unbedingt den Haken bei „Auf privat ändern" aktivieren, sonst kann die Liste und deren Mitglieder von jedem öffentlich eingesehen werden.
   ![image](https://user-images.githubusercontent.com/19272095/89303368-66ef6b00-d66c-11ea-9cc1-b7dbe40e8512.png)
 
-**4.** Mitglieder zur Liste hinzufügen
-  - Auf "Liste bearbeiten" klicken 
+### 4. Mitglieder hinzufügen
+  - Auf "Liste bearbeiten" klicken\
     ![image](https://user-images.githubusercontent.com/19272095/89303636-bdf54000-d66c-11ea-9893-84b4a53ec1f2.png)
-  - Auf "Mitglieder verwalten" klicken
+  - Auf "Mitglieder verwalten" klicken\
     ![image](https://user-images.githubusercontent.com/19272095/89303789-ef6e0b80-d66c-11ea-9bcd-54b6939903fc.png)
-  - Unter "Vorgeschlagen" nach dem Twitter-Benutzernamen oder dem Anzeige-Namen suchen
+  - Unter "Vorgeschlagen" nach dem Twitter-Benutzernamen oder dem Anzeige-Namen suchen\
     ![image](https://user-images.githubusercontent.com/19272095/89303878-0f9dca80-d66d-11ea-8c76-62327d87d998.png)
 
-**4.1** Variante A)
- Benutzer hat sein Profil auf „öffentlich&quot; eingestellt
-  1. auf „Hinzufügen&quot; klicken
-  2. Zum letzten Punkt dieser Anleitung springen.
-- Variante B)
- Benutzer hat sein Profil auf „privat&quot; eingestellt
- (zu Erkennen am Schloss-Symbol beim Benutzername)
+### 4.1 Variante A
+- Benutzer hat sein Profil auf "öffentlich" eingestellt
+  1. auf "Hinzufügen" klicken
+  2. zum letzten Punkt dieser Anleitung springen.
+
+### 4.2 Variante B
+- Benutzer hat sein Profil auf "privat" eingestellt\
+  (zu Erkennen am Schloss-Symbol beim Benutzername)
 
   - Listen-Verwaltung verlassen und unter „Twitter durchsuchen&quot; nach dem Benutzer suchen ![](RackMultipart20200804-4-188u6vx_html_3b49688b06b4a5c5.gif)
   - ![](RackMultipart20200804-4-188u6vx_html_509d4bd119206245.png)
