@@ -25,7 +25,7 @@ Die Zuweisung der Liste zur Wache und die Entgegennahme der Rückmeldungen erfol
 
 - Name: 
 
-  > „RMLD – `‹KFZ-Kennzeichen›` `‹Wachen-Typ›` `‹kurzer Wachenname›`"
+  > "RMLD – `‹KFZ-Kennzeichen›` `‹Wachen-Typ›` `‹kurzer Wachenname›`"
   
   Beispiele:
   - RMLD – CB FW GW Süd
@@ -33,27 +33,25 @@ Die Zuweisung der Liste zur Wache und die Entgegennahme der Rückmeldungen erfol
 
 - Beschreibung: 
 
-  > „Rückmeldesystem – `‹voller Wachenname›`"
+  > "Rückmeldesystem – `‹voller Wachenname›`"
   
   Beispiele:
   - Rückmeldesystem – CB FW Gerätehaus Süd
   - Rückmeldesystem – SPN HF Testwache
 
-- **ACHTUNG**: unbedingt den Haken bei „Auf privat ändern" aktivieren, sonst kann die Liste und deren Mitglieder von jedem öffentlich eingesehen werden.
+- **ACHTUNG**: unbedingt den Haken bei „Auf privat ändern" aktivieren, sonst kann die Liste und deren Mitglieder von jedem öffentlich eingesehen werden.\
 
-![image](https://user-images.githubusercontent.com/19272095/89303368-66ef6b00-d66c-11ea-9cc1-b7dbe40e8512.png)
+  ![image](https://user-images.githubusercontent.com/19272095/89303368-66ef6b00-d66c-11ea-9cc1-b7dbe40e8512.png)
 
-- ![](RackMultipart20200804-4-188u6vx_html_743f1a7b8d169921.png)
+**4.** Mitglieder zur Liste hinzufügen
+  - Auf "Liste bearbeiten" klicken 
+    ![image](https://user-images.githubusercontent.com/19272095/89303636-bdf54000-d66c-11ea-9893-84b4a53ec1f2.png)
+  - Auf "Mitglieder verwalten" klicken
+    ![image](https://user-images.githubusercontent.com/19272095/89303789-ef6e0b80-d66c-11ea-9bcd-54b6939903fc.png)
+  - Unter "Vorgeschlagen" nach dem Twitter-Benutzernamen oder dem Anzeige-Namen suchen
+    ![image](https://user-images.githubusercontent.com/19272095/89303878-0f9dca80-d66d-11ea-8c76-62327d87d998.png)
 
-1. Mitglieder zur Liste hinzufügen
-  - Auf „Liste bearbeiten&quot; klicken ![](RackMultipart20200804-4-188u6vx_html_fc4f7b6fcf5e8700.gif)
-  - ![](RackMultipart20200804-4-188u6vx_html_a37f04d80da0da8a.png)
-  - Auf „Mitglieder verwalten&quot; klicken ![](RackMultipart20200804-4-188u6vx_html_5c13c3459e02f675.gif)
-  - ![](RackMultipart20200804-4-188u6vx_html_a7aa39ffb2d651e3.png)
-  - Unter „Vorgeschlagen&quot; nach dem Twitter-Benutzernamen oder dem Anzeige-Namen suchen
-  - ![](RackMultipart20200804-4-188u6vx_html_62c2935602b4f691.png)
-
-- Variante A)
+**4.1** Variante A)
  Benutzer hat sein Profil auf „öffentlich&quot; eingestellt
   1. auf „Hinzufügen&quot; klicken
   2. Zum letzten Punkt dieser Anleitung springen.
