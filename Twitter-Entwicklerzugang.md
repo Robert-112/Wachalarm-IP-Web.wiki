@@ -9,7 +9,10 @@ Ohne Entwickler-Zugang ist keine Verteilung der Rückmeldung über Twitter mögl
 
 # 2. Entwicklerzugang freischalten
 
-Der Server des Wachalarm IP-Web ruft Twitter-Listen direkt über Twitter ab und liest die Mitglieder der einzelnen Listen aus. Damit er das kann wird pro genutztem Twitter-Account, welcher die Listen verwaltet, die Berechtigung zum aufrufen der API von Twitter benötigt. Um diese Berechtigung zu erhalten muss eine "Anwendung" (App) in Twitter erstellt werden, welche die eindeutigen Zugangsschlüssel (API-Keys) generiert. 
+Der Server des Wachalarm IP-Web ruft Twitter-Listen direkt über Twitter ab und liest die Mitglieder der einzelnen Listen aus. Damit er das kann wird pro genutztem Twitter-Account, welcher die Listen verwaltet, die Berechtigung zum aufrufen der API von Twitter benötigt. Um diese Berechtigung zu erhalten muss eine "Anwendung" (App) in Twitter erstellt werden, welche die eindeutigen Zugangsschlüssel (API-Keys) generiert.
+ 
+> **Hinweis**\
+Der genaue Vorgang in Twitter zum beantragen eines Entwickler-Zugangs und zum Erstellen einer Anwendung (inkl. Abrufen der Schlüssel, Geheimnisse und der Tokens) kann variieren. Wenn die nachfolgenden Anweisungen nicht der Twitter-Website entsprechen, lesen Sie die Twitter-Entwicklerdokumentation.
 
 ## 2.1 "Developer Access" beantragen
 
@@ -17,9 +20,6 @@ Zunächst muss ein Entwicklerzugang bei Twitter beantragt werden. Er wird dann d
 
 > **Achtung**\
 Die Freischaltung des Entwicklerzugangs durch Twitter kann 1-3 Tage dauern.
-
-> **Hinweis**\
-Der genaue Vorgang in Twitter zum Erstellen einer Anwendung und zum Abrufen der Schlüssel, Geheimnisse und des Tokens kann variieren. Wenn die nachfolgenden Anweisungen nicht der Twitter-Website entsprechen, lesen Sie die Twitter-Entwicklerdokumentation.
 
 ### 2.1.1 Entwicklerseite aufrufen
 Navigieren Sie in einem Webbrowser zu [https://developer.twitter.com/](https://developer.twitter.com/) und loggin Sie sich mit Ihrem Benutzernamen und Passwort ein.
@@ -83,8 +83,13 @@ Die Anfrage ist jetzt gestellt und wird durch Twitter geprüft. Sie erhalten die
 Wenn Sie noch keine Twitter-Anwendung (App) besitzen, müssen Sie zunächst eine neue erstellen. Sie müssen dazu bereits über ein Twitter-Konto mit Entwickler-Zugang verfügen.
 
 ### 2.2.1 Login
-
 Navigieren Sie in einem Webbrowser zu [Twitter For Developers](https://developer.twitter.com/en/apps), loggen Sie sich ein und wählen Sie "App erstellen" (Create an app) aus.
 ![image](https://user-images.githubusercontent.com/19272095/89316284-2f88ba80-d67c-11ea-9e3c-1bbce5bac2ae.png)
 
 ### 2.2.2 App erstellen
+Geben Sie auf der Seite "Create an application" (Anwendung erstellen) die Details für die neue App an, und klicken Sie anschließend auf "Create your Twitter application" (Twitter-Anwendung erstellen).
+![image](https://user-images.githubusercontent.com/19272095/89316839-de2cfb00-d67c-11ea-9e3c-996982677e73.png)
+
+### 2.2.3 Schlüssel und Token ermitteln
+Klicken Sie auf der Anwendungsseite auf die Registerkarte "Keys and Tokens" (Schlüssel und Token), und kopieren Sie die Werte für **"Consumer API Key"** (Consumer-API-Schlüssel) und **"Consumer API Secret"** (Consumer-API-Geheimnis). Wählen Sie außerdem **"Erstellen"** unter **"Access Token"** und **"Access Token Secret"** (Zugriffstoken und Zugriffstokengeheimnis) aus, um die Zugriffstoken zu generieren. Kopieren Sie die Werte für **"Access Token"** (Zugriffstoken) und **"Access Token Secret"** (Zugriffstokengeheimnis).
+Speichern Sie alle vier Werte, die Sie für die Twitter-Anwendung abgerufen haben und übermitteln Sie diese an den Betreiber des Wachalarm IP-Web.
