@@ -15,7 +15,7 @@ Die Zuweisung der Liste zur Wache und die Entgegennahme der Rückmeldungen erfol
 ### 1. Einloggen 
 - auf [https://twitter.com/](https://twitter.com/) mit dem Account, der die Liste verwalten soll.
 
-### 2. Entwickler-Zugang beantragen
+### 2. Entwickler-Zugang beantragen (optional)
 - nur notwendig falls noch keine API-Zugangsdaten vorhanden sind 
 - siehe Anleitung Twitter-Entwicklerzugang:
   - [https://developer.twitter.com/en/apply-for-access](https://developer.twitter.com/en/apply-for-access)
@@ -53,12 +53,12 @@ Die Zuweisung der Liste zur Wache und die Entgegennahme der Rückmeldungen erfol
   - Unter "Vorgeschlagen" nach dem Twitter-Benutzernamen oder dem Anzeige-Namen suchen\
     ![image](https://user-images.githubusercontent.com/19272095/89303878-0f9dca80-d66d-11ea-8c76-62327d87d998.png)
 
-### 4.1 Variante A
+### 4.1 Variante A - öffentliches Profil
 - Benutzer hat sein Profil auf "öffentlich" eingestellt
   1. auf "Hinzufügen" klicken
   2. zum letzten Punkt dieser Anleitung springen.
 
-### 4.2 Variante B
+### 4.2 Variante B - privates Profil
 - Benutzer hat sein Profil auf "privat" eingestellt\
   (zu Erkennen am Schloss-Symbol beim Benutzername)
 
@@ -67,14 +67,14 @@ Die Zuweisung der Liste zur Wache und die Entgegennahme der Rückmeldungen erfol
   2. Auf das Profil des Benutzers navigieren und "Folgen" klicken\
      ![image](https://user-images.githubusercontent.com/19272095/89305298-c51d4d80-d66e-11ea-80d9-5a2be58bf574.png)
   3. Twitter sendet jetzt eine Anfrage an den Nutzer, dass ein neuer Account Ihm folgen möchte. Diese Anfrage muss der Benutzer in der Twitter-App bestätigen.\
-     ![image](https://user-images.githubusercontent.com/19272095/89305414-e54d0c80-d66e-11ea-9305-e0156011b153.png)
-  4. Auf dem Handy erscheint folgende Nachricht:\
+     ![image](https://user-images.githubusercontent.com/19272095/89306183-ce5aea00-d66f-11ea-99f9-0798e2313e64.png)
+  4. Auf dem Smarthpone erscheint folgende Nachricht (Twitter-App muss installiert sein):\
      ![image](https://user-images.githubusercontent.com/19272095/89305454-f269fb80-d66e-11ea-99b0-32d447e6a32a.png) ![image](https://user-images.githubusercontent.com/19272095/89305522-06adf880-d66f-11ea-8d28-f936228ec011.png)
-  5. Ist die Bestätigung durch den Nutzer erfolgt, kann der Nutzer nun der Liste hinzugefügt werden.\
-     (Siehe Punkt "[Mitglieder hinzufügen](wiki/R%C3%BCckmeldefunktion#4-mitglieder-hinzuf%C3%BCgen)")
+  5. Ist die Bestätigung durch den Nutzer erfolgt, kann dieser nun der Liste hinzugefügt werden.\
+     (siehe Punkt "[Mitglieder hinzufügen](/R%C3%BCckmeldefunktion#4-mitglieder-hinzuf%C3%BCgen)")
 
 ### 5. Liste Verwalten
 - Der Benutzer ist jetzt der Liste hinzugefügt.
 - Er und seine Tweets werden jetzt in der Liste aufgeführt.
 - kann der Nutzer auch wieder entfernt werden:\
-  ![image](https://user-images.githubusercontent.com/19272095/89305799-61475480-d66f-11ea-8ab6-9c49b19ccd95.png)
+  ![image](https://user-images.githubusercontent.com/19272095/89306375-11b55880-d670-11ea-8b7e-255f9152d7ff.png)
