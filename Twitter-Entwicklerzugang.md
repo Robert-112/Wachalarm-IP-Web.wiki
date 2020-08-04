@@ -30,13 +30,29 @@ Der genaue Vorgang in Twitter zum Erstellen einer Anwendung und zum Abrufen der 
 ![image](https://user-images.githubusercontent.com/19272095/89312162-33fea480-d677-11ea-8f59-3ab9fbcea8ea.png)
 5. Füllen Sie die notwendigen Daten über Ihre Organisation aus\
 ![image](https://user-images.githubusercontent.com/19272095/89312235-4ed11900-d677-11ea-81a0-044d9d23898f.png)
-6. Beschreiben Sie die angedachte Nutzung (in englischer Sprache)\
+6. Beschreiben Sie in Ihren Worten die angedachte Nutzung (in englischer Sprache)\
 ![image](https://user-images.githubusercontent.com/19272095/89312376-7c1dc700-d677-11ea-87ed-dc20d697fcab.png)\
-Hier ein möglicher Text für die Rückmeldefunktion:\
+Hier ein möglicher Text für die Nutzung der Rückmeldefunktion:
 
-
-```Hallo, 
-we already using a service for our customers, which send automatic tweets, each time a fire brigade was alerted to a new mission. It´s called “Twitter EVI” and is provided by our partner “Leitstelle xxxx”. With this service we also inform the people who living in the area of “Amt/Stadt/Gemeinde xxx” about the work of our firefighters. Now we want to add a new feature with a new Application, which allow us to manage and control the members of our fire brigade, by adding them to different lists and sending direct messages over the Twitter-API to them. The direct messages contains some information about the mission and a link to the webpage of the application "Wachalarm IP-Web" With best regards xxxxx```
+```
+Hallo, 
+we already using a service for our customers, which send automatic tweets, each time a fire brigade was alerted to a new mission. It´s called “Twitter EVI” and is provided by our partner “Leitstelle xxxx”. 
+With this service we also inform the people who living in the area of “Amt/Stadt/Gemeinde xxx” about the work of our firefighters. 
+Now we want to add a new feature with a new Application, which allow us to manage and control the members of our fire brigade, by adding them to different lists and sending direct messages over the Twitter-API to them. 
+The direct messages contains some information about the mission and a link to the webpage of the application "Wachalarm IP-Web". 
+With best regards 
+xxxxx
+```
+7. Setzen Sie den Haken bei\
+"Will your app use Tweet, Retweet, like, follow, or Direct Message functionality?"\
+und Beschreiben Sie die geplanten Funktionen  (in englischer Sprache)\
+![image](https://user-images.githubusercontent.com/19272095/89312376-7c1dc700-d677-11ea-87ed-dc20d697fcab.png)\
+8. Überprüfen Sie Ihre Angaben\
+![image](https://user-images.githubusercontent.com/19272095/89314339-d3249b80-d679-11ea-8a80-42f389865547.png)
+9. Akzeptieren Sie das "Developer Agreement" und bestätigen Sie Ihre E-Mail-Adresse\
+![image](https://user-images.githubusercontent.com/19272095/89314379-df105d80-d679-11ea-863f-682746b2a639.png)
+10. Die Anfrage ist jetzt gestellt und wird durch Twitter geprüft. Sie erhalten die Freigabe per Mail durch Twitter.\
+![image](https://user-images.githubusercontent.com/19272095/89314529-0ebf6580-d67a-11ea-86e4-4f156297d1af.png)
 
 
 erstellen Sie ein Entwicklerkonto, und wählen Sie "App erstellen" (Create an app) aus. Möglicherweise wird eine Meldung angezeigt, dass Sie ein Twitter-Entwicklerkonto beantragen müssen. Zögern Sie nicht, diese Anfrage zu übermitteln, und nachdem sie genehmigt wurde, sollten Sie eine Bestätigungs-E-Mail erhalten. Es kann mehrere Tage dauern, bis die Genehmigung für ein Entwicklerkonto erfolgt ist.
