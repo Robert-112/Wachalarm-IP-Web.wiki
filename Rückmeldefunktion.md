@@ -62,23 +62,19 @@ Die Zuweisung der Liste zur Wache und die Entgegennahme der Rückmeldungen erfol
 - Benutzer hat sein Profil auf "privat" eingestellt\
   (zu Erkennen am Schloss-Symbol beim Benutzername)
 
-  - Listen-Verwaltung verlassen und unter „Twitter durchsuchen&quot; nach dem Benutzer suchen ![](RackMultipart20200804-4-188u6vx_html_3b49688b06b4a5c5.gif)
-  - ![](RackMultipart20200804-4-188u6vx_html_509d4bd119206245.png)
-  - Auf das Profil des Benutzers navigieren und „Folgen&quot; klicken ![](RackMultipart20200804-4-188u6vx_html_7508f092013eb7be.gif)
-  - ![](RackMultipart20200804-4-188u6vx_html_e96f404d5015b422.png)
-  - Twitter sendet jetzt eine Anfrage an den Nutzer, dass ein neuer Account Ihm folgen möchte. Diese Anfrage muss der Benutzer in der Twitter-App bestätigen.
-  - ![](RackMultipart20200804-4-188u6vx_html_3af9400f30ca0458.png)
-  - Auf dem Handy erscheint folgende Nachricht:
-  - ![](RackMultipart20200804-4-188u6vx_html_dacbc47e2c0c32d7.png) ![](RackMultipart20200804-4-188u6vx_html_e84326c9d33a0c40.png)
-  - Ist die Bestätigung durch den Nutzer erfolgt, kann der Nutzer nun der Liste hinzugefügt werden.
-  - Siehe Punkt „Mitglieder zur Liste hinzufügen&quot;
+  1. Listen-Verwaltung verlassen und unter "Twitter durchsuchen" nach dem Benutzer suchen\
+     ![image](https://user-images.githubusercontent.com/19272095/89305136-8f786480-d66e-11ea-8369-e86d56ea9a5e.png)
+  2. Auf das Profil des Benutzers navigieren und "Folgen" klicken\
+     ![image](https://user-images.githubusercontent.com/19272095/89305298-c51d4d80-d66e-11ea-80d9-5a2be58bf574.png)
+  3. Twitter sendet jetzt eine Anfrage an den Nutzer, dass ein neuer Account Ihm folgen möchte. Diese Anfrage muss der Benutzer in der Twitter-App bestätigen.\
+     ![image](https://user-images.githubusercontent.com/19272095/89305414-e54d0c80-d66e-11ea-9305-e0156011b153.png)
+  4. Auf dem Handy erscheint folgende Nachricht:\
+     ![image](https://user-images.githubusercontent.com/19272095/89305454-f269fb80-d66e-11ea-99b0-32d447e6a32a.png) ![image](https://user-images.githubusercontent.com/19272095/89305522-06adf880-d66f-11ea-8d28-f936228ec011.png)
+  5. Ist die Bestätigung durch den Nutzer erfolgt, kann der Nutzer nun der Liste hinzugefügt werden.\
+     (Siehe Punkt "[Mitglieder hinzufügen](wiki/R%C3%BCckmeldefunktion#4-mitglieder-hinzuf%C3%BCgen)")
 
-1. Liste Verwalten
-
+### 5. Liste Verwalten
 - Der Benutzer ist jetzt der Liste hinzugefügt.
 - Er und seine Tweets werden jetzt in der Liste aufgeführt.
-- kann der Nutzer auch wieder entfernt werden.
-- ![](RackMultipart20200804-4-188u6vx_html_d03e3a59d3c34887.png)
-
-Listenverwaltung Rückmeldesystem Wachalarm-IP (Version 1) Seite 3
-***
+- kann der Nutzer auch wieder entfernt werden:\
+  ![image](https://user-images.githubusercontent.com/19272095/89305799-61475480-d66f-11ea-8ab6-9c49b19ccd95.png)
