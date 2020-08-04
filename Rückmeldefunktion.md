@@ -71,7 +71,7 @@ Die Zuweisung der Liste zur Wache und die Entgegennahme der Rückmeldungen erfol
   4. Auf dem Smarthpone erscheint folgende Nachricht (Twitter-App muss installiert sein):\
      ![image](https://user-images.githubusercontent.com/19272095/89305454-f269fb80-d66e-11ea-99b0-32d447e6a32a.png) ![image](https://user-images.githubusercontent.com/19272095/89305522-06adf880-d66f-11ea-8d28-f936228ec011.png)
   5. Ist die Bestätigung durch den Nutzer erfolgt, kann dieser nun der Liste hinzugefügt werden.\
-     (siehe Punkt "[Mitglieder hinzufügen](/R%C3%BCckmeldefunktion#4-mitglieder-hinzuf%C3%BCgen)")
+     (siehe Punkt "[Mitglieder hinzufügen](R%C3%BCckmeldefunktion#4-mitglieder-hinzuf%C3%BCgen)")
 
 ### 5. Liste Verwalten
 - Der Benutzer ist jetzt der Liste hinzugefügt.
