@@ -17,7 +17,7 @@ Diese Anleitung erklärt, wie eigenständig Twitter-Benutzer zu einer Twitter-Li
 
 ### 2. Entwickler-Zugang beantragen (optional)
 - nur notwendig falls noch keine API-Zugangsdaten vorhanden sind 
-- siehe Anleitung Twitter-Entwicklerzugang:
+- siehe Anleitung [Twitter-Entwicklerzugang](Twitter-Entwicklerzugang):
   - [https://developer.twitter.com/en/apply-for-access](https://developer.twitter.com/en/apply-for-access)
   - Achtung: die Freischaltung durch Twitter kann 1-3 Tage dauern
   - Ohne Entwickler-Zugang ist keine Verteilung der Rückmeldung an die Twitter-Liste möglich
