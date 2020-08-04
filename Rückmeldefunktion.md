@@ -1,10 +1,5 @@
-![](RackMultipart20200804-4-188u6vx_html_3ab80b502196c08f.png)
-
-# **Anleitung**
 
 # **Listenverwaltung Rückmeldesystem**
-
-# Vorwort
 
 Diese Anleitung erklärt, wie Twitter-Benutzer zu einer Twitter-Liste hinzugefügt werden.
 
@@ -14,23 +9,27 @@ Die Mitglieder der Wache müssen die Twitter-App auf Ihren Mobil-Telefonen insta
 
 Die Zuweisung der Liste zur Wache und die Entgegennahme der Rückmeldungen erfolgt über den Wachalarm-IP-Web der Leitstelle Lausitz unter [https://wachalarm.leitstelle-lausitz.de/](https://wachalarm.leitstelle-lausitz.de/) .
 
-# Anleitung
 
-1. Einloggen auf [https://twitter.com/](https://twitter.com/) mit dem Account, der die Liste verwalten soll.
-2. Entwickler-Zugang beantragen, falls noch keine API-Zugangsdaten vorhanden sind
- (für Twitter-EVI-Accounts nicht notwendig)
+## Anleitung zur Pflege von Twitter-Listen
 
-- [https://developer.twitter.com/en/apply-for-access](https://developer.twitter.com/en/apply-for-access)
-- Achtung: Freischaltung kann 1-3 Tage dauern
-- Ohne Entwickler-Zugang ist keine Verteilung der Rückmeldung an die Twitter-Liste möglich
+**1.** Einloggen auf [https://twitter.com/](https://twitter.com/) mit dem Account, der die Liste verwalten soll.
 
-1. Unter „Listen&quot; eine Neue Liste anlegen:
- (falls noch nicht vorhanden, sonst die bestehende Liste auswählen)
+**2.** Entwickler-Zugang beantragen, falls noch keine API-Zugangsdaten vorhanden sind 
+- siehe Anleitung Twitter-Entwicklerzugang:
+  - [https://developer.twitter.com/en/apply-for-access](https://developer.twitter.com/en/apply-for-access)
+  - Achtung: die Freischaltung durch Twitter kann 1-3 Tage dauern
+  - Ohne Entwickler-Zugang ist keine Verteilung der Rückmeldung an die Twitter-Liste möglich
 
-- Name: „RMLD – ‹KFZ-Kennzeichen›‹Wachen-Typ›‹kurzer Wachenname›&quot;
+**3.** Unter "Listen" eine Neue Liste anlegen:\
+(falls noch nicht vorhanden, sonst die bestehende Liste auswählen)
+
+- Name: 
+> „RMLD – `‹KFZ-Kennzeichen›` `‹Wachen-Typ›` `‹kurzer Wachenname›`"
   - RMLD – CB FW GW Süd
   - RMLD – SPN HF Test
-- Beschreibung: „Rückmeldesystem – ‹voller Wachenname›&quot;
+- Beschreibung: „Rückmeldesystem – ‹voller Wachenname›
+
+&quot;
   - Rückmeldesystem – CB FW Gerätehaus Süd
   - Rückmeldesystem – SPN HF Testwache
 - ACHTUNG: unbedingt den Haken bei „Auf privat ändern&quot; aktivieren, sonst kann die Liste und deren Mitglieder von jedem öffentlich eingesehen werden.
@@ -73,3 +72,4 @@ Die Zuweisung der Liste zur Wache und die Entgegennahme der Rückmeldungen erfol
 - ![](RackMultipart20200804-4-188u6vx_html_d03e3a59d3c34887.png)
 
 Listenverwaltung Rückmeldesystem Wachalarm-IP (Version 1) Seite 3
+***
