@@ -24,16 +24,24 @@ Die Zuweisung der Liste zur Wache und die Entgegennahme der Rückmeldungen erfol
 (falls noch nicht vorhanden, sonst die bestehende Liste auswählen)
 
 - Name: 
-> „RMLD – `‹KFZ-Kennzeichen›` `‹Wachen-Typ›` `‹kurzer Wachenname›`"
+
+  > „RMLD – `‹KFZ-Kennzeichen›` `‹Wachen-Typ›` `‹kurzer Wachenname›`"
+  
+  Beispiele:
   - RMLD – CB FW GW Süd
   - RMLD – SPN HF Test
-- Beschreibung: „Rückmeldesystem – ‹voller Wachenname›
 
-&quot;
+- Beschreibung: 
+
+  > „Rückmeldesystem – `‹voller Wachenname›`"
+  
+  Beispiele:
   - Rückmeldesystem – CB FW Gerätehaus Süd
   - Rückmeldesystem – SPN HF Testwache
-- ACHTUNG: unbedingt den Haken bei „Auf privat ändern&quot; aktivieren, sonst kann die Liste und deren Mitglieder von jedem öffentlich eingesehen werden.
- ![](RackMultipart20200804-4-188u6vx_html_fc4f7b6fcf5e8700.gif)
+
+- **ACHTUNG**: unbedingt den Haken bei „Auf privat ändern" aktivieren, sonst kann die Liste und deren Mitglieder von jedem öffentlich eingesehen werden.
+
+![image](https://user-images.githubusercontent.com/19272095/89303368-66ef6b00-d66c-11ea-9cc1-b7dbe40e8512.png)
 
 - ![](RackMultipart20200804-4-188u6vx_html_743f1a7b8d169921.png)
 
