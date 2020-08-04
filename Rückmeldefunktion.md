@@ -1,16 +1,13 @@
+# Listenverwaltung Rückmeldesystem
 
-# **Listenverwaltung Rückmeldesystem**
-
-Diese Anleitung erklärt, wie Twitter-Benutzer zu einer Twitter-Liste hinzugefügt werden.
-
-Das Rückmeldesystem des Wachalarm-IP liest im Einsatzfall die Mitglieder dieser Liste aus und sendet an jedem Twitter-Benutzer einen Link zur Einsatzrückmeldung.
-
-Die Mitglieder der Wache müssen die Twitter-App auf Ihren Mobil-Telefonen installiert und Push-Mitteilungen aktiviert haben.
-
-Die Zuweisung der Liste zur Wache und die Entgegennahme der Rückmeldungen erfolgt über den Wachalarm-IP-Web der Leitstelle Lausitz unter [https://wachalarm.leitstelle-lausitz.de/](https://wachalarm.leitstelle-lausitz.de/) .
-
+Das Rückmeldesystem des Wachalarm IP-Web liest im Einsatzfall die Mitglieder einer bestehenden externen Liste (oder auch Gruppe) aus und sendet an jedem Mitglied der Liste einen Link zur persönlichen Einsatzrückmeldung.
+Aktuell wird nur Twitter zur Listenverwaltung unterstützt.
+Die Mitglieder der Wache müssen die Twitter-App auf Ihrem Smartphone installiert und Push-Mitteilungen aktiviert haben.
+Die Zuweisung der entsprechenden Liste zu einer bestimmten Wache und die Entgegennahme der Rückmeldungen erfolgt über den Wachalarm IP-Web.
 
 ## Anleitung zur Pflege von Twitter-Listen
+
+Diese Anleitung erklärt, wie Twitter-Benutzer zu einer Twitter-Liste hinzugefügt werden.
 
 ### 1. Einloggen 
 - auf [https://twitter.com/](https://twitter.com/) mit dem Account, der die Liste verwalten soll.
