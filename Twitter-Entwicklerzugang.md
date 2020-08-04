@@ -46,7 +46,12 @@ xxxxx
 7. Setzen Sie den Haken bei\
 "Will your app use Tweet, Retweet, like, follow, or Direct Message functionality?"\
 und Beschreiben Sie die geplanten Funktionen  (in englischer Sprache)\
-![image](https://user-images.githubusercontent.com/19272095/89312376-7c1dc700-d677-11ea-87ed-dc20d697fcab.png)\
+![image](https://user-images.githubusercontent.com/19272095/89314782-6231b380-d67a-11ea-8674-10e45466c350.png)\
+Hier ein möglicher Text:
+
+```
+We want to send direct messages to members of a list, which contains some information about the mission and a link to the webpage of the application "Wachalarm IP-Web". 
+```
 8. Überprüfen Sie Ihre Angaben\
 ![image](https://user-images.githubusercontent.com/19272095/89314339-d3249b80-d679-11ea-8a80-42f389865547.png)
 9. Akzeptieren Sie das "Developer Agreement" und bestätigen Sie Ihre E-Mail-Adresse\
