@@ -35,31 +35,33 @@ Alle potenziellen Rückmeldungen in CSV mit aufnehmen
 - Seite mit aktiven Clients anpassen:
 	- nicht zwingend als Tabelle, sondern eher als .col mit Buttons um Aktionen an Clients zu senden
 	- einzelnen Client über Verwaltungsoberfläche neu laden lassen
-- besserer Log-Status: Browserversion ermitteln, User ermitteln
-- Uhrzeit am Anfang irgendwo platzieren (nicht immer oben links)
-- Maus auf Alarmmonitor nach Zeit x ausblenden
-- Datenbank nach bestimmter Zeit aufräumen
+
 - Client-IP bei Reverse-Proxy richtig ermitteln
 - eingehende JSON-Objekte auf plausibilität prüfen
 
 ## 3. Priorität (Neuerungen)
 
-- Rückmeldefunktion für Einsatzkräfte
-- Schnittstelle zu weiterem Wachalarm-Web-Server um Einsätze und Rückmeldungen untereinander auszutauschen
-- Pakete aktualisieren
-	- textfit aktualisieren
 
-# Wishes & Dreams (zu späterer Zeit)
+# Wishes & Dreams 
+
+> Sammlung von Ideen und nützlichen Anpassungen
 
 - anpassen der Durchsage je Benutzer, durch eigene Ersetzung und Reihenfolge
 - Ausnahmen festlegen können, wann keine Musik abgespielt wird
-
 
 # Erledigt
 
 * ~~Individuelle Texte für Web-Anwendung hinterlegen können:~~
   * ~~"© Leitstelle Lausitz"~~
   * ~~Impressum~~
-  * ~~Datenschutzerklärung~~\
-  * ~~Titel der Anwendung~~\
-  * ~~Versionsnummer~~\
+  * ~~Datenschutzerklärung~~
+  * ~~Titel der Anwendung~~
+  * ~~Versionsnummer~~
+* ~~Rückmeldefunktion für Einsatzkräfte~~
+* ~~Schnittstelle zu weiterem Wachalarm-Web-Server um Einsätze und Rückmeldungen untereinander auszutauschen~~
+* ~~Pakete aktualisieren~~
+  * ~~textfit aktualisieren~~
+* ~~besserer Log-Status: Browserversion ermitteln, User ermitteln~~
+* ~~Uhrzeit am Anfang irgendwo platzieren (nicht immer oben links)~~
+* ~~Maus auf Alarmmonitor nach Zeit x ausblenden~~
+* ~~Datenbank nach bestimmter Zeit aufräumen~~
