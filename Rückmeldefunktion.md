@@ -20,9 +20,11 @@ Die Funktionsweise des Rückmeldesystems wird hier Anhand der Feuerwehr "Schanke
 ## Vorbereitung
 
 1. die FF Schankenhain hat einen Twitter-Account "@fire_schankenhain", bei dem der Entwicklerzugang freigeschaltet ist.
+   * siehe [Twitter-Entwicklerzugang](Twitter-Entwicklerzugang) im Wiki
 2. der Verwalter des Twitter-Accounts hat eine private Liste "RMLD - FF Schankenhain" angelegt und dieser Liste alle Mitglieder der FF zugeordnet\
    (eine Liste bei Twitter besteht aus verschiedenen Nutzern ("Follower"). Die Liste kann "privat" sein, so dass von außen keiner einsehen kann wer der Liste zugeordnet ist.)
-
+   * siehe [Anleitung zur Pflege von Twitter-Listen](Rückmeldefunktion#anleitung-zur-pflege-von-twitter-listen)
+ 
 ## Beispieleinsatz
 
 1. die FF Schankenhain wird zu einem Verkehrsunfall alarmiert 
