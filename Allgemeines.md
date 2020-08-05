@@ -9,6 +9,8 @@ Bereits ohne Anmeldung steht der Wachalarm IP-Web jedem voll Funktionsfähig zur
 
 Mit einer Anmeldung können, entsprechend der vergebenen Berechtigungen, weitere Einsatzdaten für einzelne Wachen eingesehen werden.
 
+Nach einer einstellbaren Ablaufzeit (von z.B. 60 Minuten) werden alle Einsatzdaten aus dem System entfernt. Die vollständigen Einsatzdaten finden sich in der Regel weiterhin in anderen Systemen wie z.B. dem Einsatzleitsytem der Leitstelle.
+
 # Funktionsumfang
 
 Generell stehen folgende Funktionen zur Verfügung:
@@ -36,7 +38,21 @@ Generell stehen folgende Funktionen zur Verfügung:
   * mit `/waip/nnnnnn` wird ein Alarmmonitor einer Wache angezeigt 
 
 ### _Dashboard_
-* Rückmeldefunktion
+
+* das Dashboard bietet eine Gesamtübersicht über einen speziellen Einsatz
+* es zeigt ebenso wie der Alarmmonitor alle einsatzrelevanten Informationen an
+* es werden alle Beteiligten Wachen inkl. der alarmierten Einsatzmittel angezeigt
+* es werden alle Rückmeldungen zum Einsatz angezeigt (sofern Rückmeldungen vorliegen)
+* das Dashboard des Einsatzes aktualisiert sich von selbst, ohne das die Seite neu geladen werden muss.
+
+### _Rückmeldefunktion_
+
+* die Rückmeldefunktion bietet für Einsatzkräfte eine einfache Möglichkeit, um vor eintreffen im Gerätehaus die Teilnahme am Einsatz anzukündigen
+* die Verwaltung der Einsatzkräfte erfolgt dabei nicht über den Wachalarm IP-Web sondern über Dritt-Systeme, wie z.B. Twitter
+* der Wachalarm IP-Web führt Listen darüber, für welche Wache ein Dritt-System zur Verfügung steht und übermittelt bei einem Einsatz einen Link zur Rückmeldeaufforderung an das Dritt-System
+* die eigentliche Rückmeldung erfolgt immer über den Wachalarm IP-Web
+* im Wiki finden Sie weitere Informationen zur [Rückmeldefunktion](Rückmeldefunktion)
+
 * Administration
   * Nutzerverwaltung
 
