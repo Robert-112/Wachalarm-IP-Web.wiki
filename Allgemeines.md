@@ -41,8 +41,8 @@ Generell stehen folgende Funktionen zur Verfügung:
 
 * das Dashboard bietet eine Gesamtübersicht über einen speziellen Einsatz
 * es zeigt ebenso wie der Alarmmonitor alle einsatzrelevanten Informationen an
-* es werden alle Beteiligten Wachen inkl. der alarmierten Einsatzmittel angezeigt
-* es werden alle Rückmeldungen zum Einsatz angezeigt (sofern Rückmeldungen vorliegen)
+* es werden alle beteiligten Wachen inkl. der alarmierten Einsatzmittel angezeigt
+* es werden alle Rückmeldungen zum Einsatz angezeigt (sofern Rückmeldungen vorliegen), inkl. einer Zeitleiste
 * das Dashboard des Einsatzes aktualisiert sich von selbst, ohne das die Seite neu geladen werden muss.
 
 ### _Rückmeldefunktion_
@@ -51,10 +51,13 @@ Generell stehen folgende Funktionen zur Verfügung:
 * die Verwaltung der Einsatzkräfte erfolgt dabei nicht über den Wachalarm IP-Web sondern über Dritt-Systeme, wie z.B. Twitter
 * der Wachalarm IP-Web führt Listen darüber, für welche Wache ein Dritt-System zur Verfügung steht und übermittelt bei einem Einsatz einen Link zur Rückmeldeaufforderung an das Dritt-System
 * die eigentliche Rückmeldung erfolgt immer über den Wachalarm IP-Web
+* für die Nutzung des Rückmeldesystems ist normalerweise eine Rücksprache mit dem Betreiber des Wachalarms notwendig (z.B. Leitstelle).\
+  Außerdem sollte eine Vereinbarung zur Auftragsverarbeitung zwischen dem Betreiber und dem Träger der Wache unterzeichnet werden. 
 * im Wiki finden Sie weitere Informationen zur [Rückmeldefunktion](Rückmeldefunktion)
 
 ### _Administration_
-  * Nutzerverwaltung
-
-
-Datenschutzfunktion
+* Nutzerverwaltung
+* Anzeige der aufgerufenen Alarmmonitore und Dashboards
+* Anzeige der akutell hinterlegten Einsätze
+* Auslösen von Test-Alarmen
+* Anzeige der Log-Datei
