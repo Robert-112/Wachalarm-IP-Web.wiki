@@ -1,12 +1,38 @@
-Die Rückmeldefunktion des Wachalarm IP-Web bietet eine einfache Möglichkeit um ein Einsatzfall durch eine Einsatzkraft zu geben.
+Die Rückmeldefunktion des Wachalarm IP-Web bietet eine einfache Möglichkeit für Einsatzkräfte, um vor eintreffen im Gerätehaus die Teilnahme am Einsatz anzukündigen.
 
 # Listenverwaltung
 
-Das Rückmeldesystem des Wachalarm IP-Web liest im Einsatzfall die Mitglieder einer bestehenden externen Liste (oder auch Gruppe) aus und sendet an jedem Mitglied der Liste einen Link zur persönlichen Einsatzrückmeldung.
+Die Verwaltung der Listen erfolgt nicht im Wachalarm IP-Web sondern in Dritt-Systemen wie z.B. Twitter.
+Das Rückmeldesystem des Wachalarm IP-Web liest im Einsatzfall die Mitglieder einer bestehenden externen Liste (oder auch Gruppe) aus und sendet an jedes Mitglied der Liste einen Link zur persönlichen Einsatzrückmeldung.
+
+Die eigentliche Einsatzrückmeldung erfolgt dann wieder auf der Webseite des Wachalarm IP-Web.
 
 **Aktuell wird nur Twitter zur Listenverwaltung unterstützt.**\
 Die Mitglieder der Wache müssen die Twitter-App auf Ihrem Smartphone installiert und Push-Mitteilungen aktiviert haben.\
 Die Zuweisung der entsprechenden Liste zu einer bestimmten Wache und die Entgegennahme der Rückmeldungen erfolgt über den Wachalarm IP-Web.
+
+# Funktionsprinzip
+
+Die Funktionsweise des Rückmeldesystems wird hier Anhand der Feuerwehr "Schankenhain" erklärt:
+
+## Vorbereitung
+
+1. die FF Schankenhain hat einen Twitter-Account "@fire_schankenhain", bei dem der Entwicklerzugang freigeschaltet ist.
+2. der Verwalter des Twitter-Accounts hat eine private Liste "RMLD - FF Schankenhain" angelegt und dieser Liste alle Mitglieder der FF zugeordnet\
+   (eine Liste bei Twitter besteht aus verschiedenen Nutzern ("Follower"). Die Liste kann "privat" sein, so dass von außen keiner einsehen kann wer der Liste zugeordnet ist.)
+
+## Beispieleinsatz
+
+1. die FF Schankenhain wird zu einem Verkehrsunfall alarmiert 
+2. Wachalarm IP-Web erhält parallel die Einsatzinformationen vom Einsatzleitsystem der Leitstelle
+3. der Wachalarm IP-Web prüft ob für die FF Schankenhain ein Dritt-System (hier Twitter) und eine Liste (hier "RMLD - FF Schankenhain") hinterlegt sind.
+4. der Wachalarm IP-Web nutzt den Entwicklerzugang des Twitter-Accounts "@fire_schankenhain" und liest die Mitglieder aus der Twitter-Liste aus
+5. alle Mitglieder der FF Schankenhain erhalten über Twitter eine persönliche Direkt-Mitteilung mit einem Link zur Einsatzrückmeldung\
+   (die Mitteilung wird bei installierter Twitter-App direkt auf dem Smarthpone des Kameraden angezeigt)
+6. Die Mitteilung enthält in etwa folgendes:\
+   `📟 🚨Einsatz für FF Schankenhain ➡ Hilfeleistungseinsatz, H:VU-mit-P jetzt Rückmeldung senden: https://xxx/xxx/xxx`
+7. Der Kamerad öffent die Twitter-App, klickt auf den Link und gibt seine Einsatzrückmeldung
+8. Die Rückmeldung wird auf allen zugehörigen Alarmmonitoren und Dashboards im Wachalarm IP-Web angezeigt, gleichzeitig rückt der Kamerad zum Einsatz aus
 
 # Anleitung zur Pflege von Twitter-Listen
 
