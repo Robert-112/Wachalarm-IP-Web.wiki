@@ -11,7 +11,7 @@ Die eigentliche Einsatzrückmeldung erfolgt dann wieder auf der Webseite des Wac
 Die Mitglieder der Wache müssen die Twitter-App auf Ihrem Smartphone installiert und Push-Mitteilungen aktiviert haben.\
 Die Zuweisung der entsprechenden Liste zu einer bestimmten Wache und die Entgegennahme der Rückmeldungen erfolgt über den Wachalarm IP-Web.
 
-> Es könnten auch andere Dienste (wie z.B. Whats-App, Signal, Telegram etc. ) zur Listenverwaltung genutzt werden. Hierzu muss es jedoch eine funktionsfähige und kostenfreie Schnittstelle zum Dienst geben. Außerdem muss es eine NPM-Bibliothek für diese Schnittstelle geben).
+> Es könnten auch andere Dienste (wie z.B. Whats-App, Signal, Telegram etc. ) zur Listenverwaltung genutzt werden. Hierzu muss es jedoch eine funktionsfähige und kostenfreie Schnittstelle zum Dienst geben. Außerdem muss es eine node.js-Bibliothek für diese Schnittstelle geben.
 
 # Funktionsprinzip
 
