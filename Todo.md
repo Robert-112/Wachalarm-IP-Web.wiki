@@ -57,7 +57,7 @@ Alle potenziellen Rückmeldungen in CSV mit aufnehmen
 
 # Erledigt
 
-~~- Individuelle Texte für Web-Anwendung hinterlegen können:~~
+~~- Individuelle Texte für Web-Anwendung hinterlegen können:~~\
 ~~* "© Leitstelle Lausitz"~~
 ~~* Impressum~~
 ~~* Datenschutzerklärung~~
