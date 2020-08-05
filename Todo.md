@@ -1,19 +1,16 @@
 # Fehler und geplante Neuerungen
 
-fehlerhafte json bei socket-api
-Umstellung auf PM2 als Service-Manager
-Link zu DBRD-Uuid auf Twitter
-Hinweis bei abgelaufenen Dashboards nach Socket-Reconnect 
-Alle potenziellen Rückmeldungen in CSV mit aufnehmen
-
-
 ## 1. Priorität (Fehler)
 
+* JSON-Objekte bei API vermischt (Struktur verändert)
+* Hinweis bei abgelaufenen Dashboards auch nach Socket-Reconnect senden
 * eingehende JSON-Objekte auf Plausibilität prüfen
 * Eingaben auf Validität prüfen
 
-## 2. Priorität (notwendige Anpassungen)
+## 2. Priorität (Anpassungen)
 
+* Umstellung auf PM2 als Service-Manager
+* alle potenziellen Rückmeldungen in CSV mit aufnehmen
 * Login verbessern:
   * Login-Seite benötigt eine Fehlerrückmeldung (wie Nutzerverwaltung): falsches Kennwort, Nutzer nicht vorhanden etc.
   * Login/Logout protokollieren
@@ -27,7 +24,7 @@ Alle potenziellen Rückmeldungen in CSV mit aufnehmen
 
 ## 3. Priorität (Neuerungen)
 
-* -
+* Link zu DBRD-Uuid auf Twitter (Wachalarm IP-Server)
 
 # Wishes & Dreams 
 
