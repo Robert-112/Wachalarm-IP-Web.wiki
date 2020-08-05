@@ -4,6 +4,9 @@
 
 * JSON-Objekte bei API vermischt (Struktur verändert)
 * Hinweis bei abgelaufenen Dashboards auch nach Socket-Reconnect senden
+* Rückmeldung korrekt aktualisieren, wenn zu einer bestehenden Rückmeldung die Funktion geändert wird
+* bei mehreren Alarmmonitoren auf einem Rechner/Browser vermischen sich möglicherweise die Anzeigen und Rückmeldungen
+  * mit Testeinsätzen prüfen
 * eingehende JSON-Objekte auf Plausibilität prüfen
 * Eingaben auf Validität prüfen
 
@@ -11,6 +14,8 @@
 
 * Umstellung auf PM2 als Service-Manager
 * alle potenziellen Rückmeldungen in CSV mit aufnehmen
+* Beschreibung der Rückmeldung anpassen (nur höhste Funktion auswählen)
+* wenn nur eine Wache in der Rückmeldung, dann diese vorauswählen
 * Login verbessern:
   * Login-Seite benötigt eine Fehlerrückmeldung (wie Nutzerverwaltung): falsches Kennwort, Nutzer nicht vorhanden etc.
   * Login/Logout protokollieren
@@ -25,13 +30,16 @@
 ## 3. Priorität (Neuerungen)
 
 * Link zu DBRD-Uuid auf Twitter (Wachalarm IP-Server)
+* Globale Einstellungen wie Standard-Anzeigezeit und Löschzeit auf der Startseite anzeigen
 
 # Wishes & Dreams 
 
 > Sammlung von Ideen und nützlichen Anpassungen
 
-- anpassen der Durchsage je Benutzer, durch eigene Ersetzung und Reihenfolge
-- Ausnahmen festlegen können, wann keine Musik abgespielt wird
+* Automatisches Routing und automatische Berechnung der Weg-Zeit bei der Rückmeldung
+  * z.B. über GPS des Smartphones
+* anpassen der Durchsage je Benutzer, durch eigene Ersetzung und Reihenfolge
+* Ausnahmen festlegen können, wann keine Musik abgespielt wird
 
 # Erledigt
 
