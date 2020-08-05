@@ -1,4 +1,6 @@
-Erläuterung folgt.
+Der Wachalarm-IP verfügt über eine einfache UDP-Schnittstelle. An diese kann ein Einsatz im JSON-Format übermittelt werden.
+
+Nachfolgendes Bespiel erläutert den Aufbau der Schnittstelle.
 
 ## Beispiel JSON
 
