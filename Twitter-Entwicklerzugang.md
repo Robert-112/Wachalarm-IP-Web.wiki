@@ -91,5 +91,22 @@ Geben Sie auf der Seite "Create an application" (Anwendung erstellen) die Detail
 ![image](https://user-images.githubusercontent.com/19272095/89316839-de2cfb00-d67c-11ea-9e3c-996982677e73.png)
 
 ### 2.2.3 Schlüssel und Token ermitteln
-Klicken Sie auf der Anwendungsseite auf die Registerkarte "Keys and Tokens" (Schlüssel und Token), und kopieren Sie die Werte für **"Consumer API Key"** (Consumer-API-Schlüssel) und **"Consumer API Secret"** (Consumer-API-Geheimnis). Wählen Sie außerdem **"Erstellen"** unter **"Access Token"** und **"Access Token Secret"** (Zugriffstoken und Zugriffstokengeheimnis) aus, um die Zugriffstoken zu generieren. Kopieren Sie die Werte für **"Access Token"** (Zugriffstoken) und **"Access Token Secret"** (Zugriffstokengeheimnis).
-Speichern Sie alle vier Werte, die Sie für die Twitter-Anwendung abgerufen haben und übermitteln Sie diese an den Betreiber des Wachalarm IP-Web.
+Klicken Sie auf der Anwendungsseite zunächst auf **"Permissions"** und ändern Sie diese über "Edit" wie folgt:
+![image](https://user-images.githubusercontent.com/19272095/89420726-6a99f500-d733-11ea-8983-9dee97717d87.png)
+
+Damit stellen Sie sicher, dass über den Entwickler-Zugang Direkt-Nachrichten an andere Nutzer gesendet werden können.
+
+Klicken Sie nun auf der Anwendungsseite auf die Registerkarte "Keys and Tokens" (Schlüssel und Token), und kopieren Sie die Werte für **"Consumer API Key"** (Consumer-API-Schlüssel) und **"Consumer API Secret"** (Consumer-API-Geheimnis). 
+
+Wählen Sie außerdem **"Erstellen"** unter **"Access Token"** und **"Access Token Secret"** (Zugriffstoken und Zugriffstokengeheimnis) aus, um die Zugriffstoken zu generieren (sollten Sie schon Access-Token erstellt haben, müssen Sie diese jetzt neu generieren).\
+Im Bereich "Access level" muss "Read, write, and Direct Messages" stehen.
+
+![image](https://user-images.githubusercontent.com/19272095/89421051-d7ad8a80-d733-11ea-8c07-a07ab3eb2032.png)
+
+Kopieren Sie die Werte für **"Access Token"** (Zugriffstoken) und **"Access Token Secret"** (Zugriffstokengeheimnis).
+Speichern Sie alle vier Werte, die Sie für die Twitter-Anwendung abgerufen haben und übermitteln Sie diese an den Betreiber des Wachalarm IP-Web in folgender Reihenfolge:
+* Accountname (@xyz)
+* API-Key
+* API-Secret-Key
+* Access-Token
+* Access-Token-Secret
