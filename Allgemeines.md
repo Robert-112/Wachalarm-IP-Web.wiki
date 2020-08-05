@@ -53,7 +53,7 @@ Generell stehen folgende Funktionen zur Verfügung:
 * die eigentliche Rückmeldung erfolgt immer über den Wachalarm IP-Web
 * im Wiki finden Sie weitere Informationen zur [Rückmeldefunktion](Rückmeldefunktion)
 
-* Administration
+### _Administration_
   * Nutzerverwaltung
 
 
