@@ -3,6 +3,7 @@
 ## 1. Priorität (Fehler)
 
 * JSON-Objekte bei API vermischt (Struktur verändert)
+* Wachenauswahl "Träger" ist zeigt einige nicht an
 * Hinweis bei abgelaufenen Dashboards auch nach Socket-Reconnect senden
 * Rückmeldung korrekt aktualisieren, wenn zu einer bestehenden Rückmeldung die Funktion geändert wird
 * bei mehreren Alarmmonitoren auf einem Rechner/Browser vermischen sich möglicherweise die Anzeigen und Rückmeldungen
