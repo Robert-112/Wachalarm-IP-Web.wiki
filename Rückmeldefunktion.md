@@ -1,5 +1,6 @@
 Die Rückmeldefunktion des Wachalarm IP-Web bietet eine einfache Möglichkeit für Einsatzkräfte, um vor eintreffen im Gerätehaus die Teilnahme am Einsatz anzukündigen.
 
+
 # Listenverwaltung
 
 Die Verwaltung der Listen erfolgt nicht im Wachalarm IP-Web sondern in Dritt-Systemen wie z.B. Twitter.
@@ -108,3 +109,15 @@ Diese Anleitung erklärt, wie eigenständig Twitter-Benutzer zu einer Twitter-Li
 - Er und seine Tweets werden jetzt in der Liste aufgeführt.
 - kann der Nutzer auch wieder entfernt werden:\
   ![image](https://user-images.githubusercontent.com/19272095/89306375-11b55880-d670-11ea-8b7e-255f9152d7ff.png)
+
+# Screenshots
+
+## Rückmeldung senden
+
+![image](https://user-images.githubusercontent.com/19272095/89553052-50cce080-d80d-11ea-8922-38948ea2a989.png)
+![image](https://user-images.githubusercontent.com/19272095/89553092-5e826600-d80d-11ea-9aa6-2b354b9049bd.png)
+
+## Push-Mittelung per Twitter
+
+![image](https://user-images.githubusercontent.com/19272095/89552132-0b5be380-d80c-11ea-9bbf-4e10f6dd3188.png)
+
