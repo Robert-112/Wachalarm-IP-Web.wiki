@@ -17,15 +17,22 @@ Der Server verfügt über eine einfache UDP-Schnittstelle. An diese kann ein Ein
 
 Der Server verfügt über eine Websocket-Schnittstelle die über https://url-der-anwendung/api per WSS angesprochen werden kann.
 
-Über die Datei "server/app_cfg.js" wird die Funktion der Schnittstelle definiert.
+Über die Datei "[server/app_cfg.js](https://github.com/Robert-112/Wachalarm-IP-Web/blob/master/server/app_cfg.js)" wird die Funktion der Schnittstelle definiert.
 
 ...weitere Erläuterungen folgen...
 
-# Verteilung von Rückmeldungen
+# Schnittstellen zur Verteilung von Rückmeldungen
 
-Der Wachalarm IP-Web selbst verwaltet keine Mitglieder von Feuerwehren. Hierzu werden Dienste anderer Anbieter genutzt. Die Verwaltung von Feuerwehr-Mitgliedern kann so eigenständig und ohne Login-Daten durch die Feuerwehren erfolgen.
+Der Wachalarm IP-Web selbst verwaltet keine Mitglieder- oder Alarmierungslisten. Hierzu werden Dienste anderer Anbieter genutzt. Auf diese Weise kann die Verwaltung von Feuerwehr-Mitgliedern eigenständig und individuell erfolgen, ohne das personenbezogene Daten durch den Wachalarm IP-Web gespeichert werden.
 
-**Wie werden dann die Kameraden  über einen Einsatz informiert und wie können Sie ein Rückmeldung geben**
+**Wie werden dann die Kameraden über einen Einsatz informiert und wie können Sie eine Rückmeldung geben?**
+
+Der Wachalarm IP-Web führt Listen darüber, ob für eine Wache ein externer Dienst zum Verteilen von Rückmeldungen verfügbar ist.\
+Aktuell werden Twitter-Listen unterstütz. 
+
+Das Auslesen der Liste (oder auch Gruppe) erfolgt über die Datei "[server/brocker.js](https://github.com/Robert-112/Wachalarm-IP-Web/blob/master/server/broker.js)". Hier können weitere Dienste eingebunden werden wie z.B. Telegram, WhatsApp oder andere Chat-Systeme.
+
+> die Anbindung weiterer Dienste zum Verteilen der Rückmeldungen ist technisch möglich, dazu muss dieser Dienst jedoch über eine freie API verfügen und bestenfalls muss auch eine fertige node.js-Bibliothek (npm) existieren
 
 # Aufbau der Datentelegramme
 
