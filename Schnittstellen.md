@@ -1,6 +1,6 @@
 Der Wachalarm IP-Web verfügt über mehrere Schnittstellen und Möglichkeiten zum Austausch von Daten. Alle Schnittstellen lassen sich durch Weiterentwicklung noch um zusätzliche Funktionen erweitern.
 
-### aktuell verfügbare Schnittstellen
+### aktuelle Möglichkeiten der Schnittstellen
 * neuen Einsatz speichern (JSON)
 * neue oder geänderte Rückmeldung speichern (JSON)
 * Verteilung von Rückmeldungen (Schnittstellen zu externem Diensten)
@@ -27,7 +27,7 @@ Der Wachalarm IP-Web selbst verwaltet keine Mitglieder- oder Alarmierungslisten.
 
 **Wie werden dann die Kameraden über einen Einsatz informiert und wie können Sie eine Rückmeldung geben?**
 
-Der Wachalarm IP-Web führt Listen darüber, ob für eine Wache ein externer Dienst zum Verteilen von Rückmeldungen verfügbar ist.\
+Der Wachalarm IP-Web führt Listen darüber, ob für eine Wache ein externer Dienst zum Verteilen von Rückmeldungen verfügbar ist. Im Einsatzfall wird für die jeweilige Wache eine Verbindung zum externen Dienst hergestellt und es werden aus einer dort geführten Liste/Gruppe die Mitglieder ausgelesen. Jedes Mitglied erhält dann vom Wachalarm IP-Web einen individuellen Link zur Einsatz-Rückmeldung. \
 Aktuell werden Twitter-Listen unterstütz. 
 
 Das Auslesen der Liste (oder auch Gruppe) erfolgt über die Datei "[server/brocker.js](https://github.com/Robert-112/Wachalarm-IP-Web/blob/master/server/broker.js)". Hier können weitere Dienste eingebunden werden wie z.B. Telegram, WhatsApp oder andere Chat-Systeme.
