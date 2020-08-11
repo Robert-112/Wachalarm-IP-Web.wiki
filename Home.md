@@ -7,7 +7,7 @@ Hier finden Sie weitere Informationen zur Nutzung des Wachalarm IP-Web
 3. [Server-Einstellungen (app_cfg.js)](Server-Einstellungen)
 4. [Benutzerverwaltung](Benutzerverwaltung)
 5. [Rückmeldefunktion](Rückmeldefunktion)
-6. [Schnittstelle](Schnittstelle)
+6. [Schnittstellen](Schnittstellen)
 7. [Sonstiges](Sonstiges)
 
 # Weiteres
