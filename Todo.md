@@ -4,6 +4,8 @@
 
 * JSON-Objekte bei API vermischt (Struktur verändert)
 * Wachenauswahl "Träger" ist zeigt einige nicht an
+* Twitter-Log verbessern/erweitern
+* Login per IP UND mit User/Kennwort
 * Hinweis bei abgelaufenen Dashboards auch nach Socket-Reconnect senden
 * Rückmeldung korrekt aktualisieren, wenn zu einer bestehenden Rückmeldung die Funktion geändert wird
 * bei mehreren Alarmmonitoren auf einem Rechner/Browser vermischen sich möglicherweise die Anzeigen und Rückmeldungen
