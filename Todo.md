@@ -12,6 +12,7 @@
   * mit Testeinsätzen prüfen
 * eingehende JSON-Objekte auf Plausibilität prüfen
 * Eingaben auf Validität prüfen
+* Uhrzeit im Vollbild wird teilweise nicht richtig dargestellt
 
 ## 2. Priorität (Anpassungen)
 
