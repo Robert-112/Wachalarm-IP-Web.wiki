@@ -18,7 +18,7 @@ Der Server verfügt über eine einfache UDP-Schnittstelle. An diese kann ein Ein
 Dritte können sich als Web-Socket-Client (z.B. Socket.io) mit dem Alarmmonitor des Wachalarm-IP-Web verbinden und sofort Alarm-Meldungen erhalten.
 
 Die Socket.io (WSS) Server-URL lautet https://url-der-anwendung/waip (/waip ist der Namespace).
-Nach erfolgreichem Connect ist durch den Client ein "Emit" mit dem Event "WAIP" und der Wachnummer als Klartextparameter zu übermitteln (z.B. "6114" für die FF Mittenwalde). Ist die Wachennummer valide und im System hinterlegt wird der Verbindungsaufruf akzeptiert und es eine stehende Verbindung wird hergestellt. Der Client muss nun noch noch auf eingehende Events lauschen.
+Nach erfolgreichem Connect ist durch den Client ein "Emit" mit dem Event "WAIP" und der Wachnummer als Klartextparameter zu übermitteln (z.B. "6114" für die FF Mittenwalde). Ist die Wachennummer valide und im System hinterlegt wird der Verbindungsaufruf akzeptiert und eine stehende Verbindung wird hergestellt. Der Client muss nun noch noch auf eingehende Events lauschen.
 
 ### Socket.io-Events
 
